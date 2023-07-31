@@ -35,6 +35,8 @@ terraform destroy
 Terraform will prompt you to confirm the deletion. Type 'yes' and press Enter to proceed. 
 
 # Bash shell automation script example 
+An automation script using bash shell scripting to automate the process of initializing Terraform, applying the configuration, and destroying the resources. Using main.tf from the AWS S3 bucket example.
+
 Save the script (terraform_automation.sh) and give it executable permissions: 
 
 ```bash
