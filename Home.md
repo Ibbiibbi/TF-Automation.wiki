@@ -2,7 +2,7 @@
 
 Ideally, this project will house an assortment of various automation scripts for Terraform that can be useful in a number of scenarios. I am fairly new to Github & Terraform so this wiki will be gradually changing as I get more comfortable with formatting and working with each platform. 
 
-**First Pieces of Code on TF-Automation and what they do.**
+**Provision Resources Section, AWS EC2 Instance**
 
 As mentioned in the comments on those commits: The code sets up a simple Terraform configuration for provisioning an AWS EC2 instance. It uses the AWS provider and creates an instance of type "t2.micro" in the "us-west-2" region.
 
