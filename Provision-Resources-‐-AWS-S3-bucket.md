@@ -32,4 +32,22 @@ If you want to remove the resources created by Terraform, run the following comm
 terraform destroy
 ```
 Terraform will prompt you to confirm the deletion. Type 'yes' and press Enter to proceed. 
+
+# Bash shell automation script example 
+Save the script (terraform_automation.sh) and give it executable permissions: 
+
+```bash
+chmod +x terraform_automation.sh
+```
+
+Now, you can run this script with the appropriate arguments to execute Terraform commands: 
+
+Usage: 
+```bash
+./terraform_automation.sh init # Initialize Terraform
+./terraform_automation.sh apply # Apply the Terraform configuration
+./terraform_automation.sh destroy # Destroy the Terraform resources
+
+By using this automation script, you can avoid manual interaction with Terraform commands, making it easier to manage and maintain your Terraform projects. It allows you to execute repetitive tasks consistently and reduces the chances of human errors during the deployment and teardown of resources.
+
  
