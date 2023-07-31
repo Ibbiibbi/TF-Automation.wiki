@@ -1,4 +1,4 @@
-Provision Resources Section, AWS EC2 Instance
+# Provision Resources Section, AWS EC2 Instance
 
 As mentioned in the comments on those commits: The code sets up a simple Terraform configuration for provisioning an AWS EC2 instance. It uses the AWS provider and creates an instance of type "t2.micro" in the "us-west-2" region.
 
