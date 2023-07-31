@@ -1,5 +1,5 @@
-# Steps to create an AWS S3 bucket
-
+# Create an AWS S3 bucket
+This simple project is for using Terraform to create an [AWS S3 Bucket](https://github.com/Ibbiibbi/TF-Automation/wiki/Glossary#aws-s3-bucket). 
 Step 1: Install Terraform
 Make sure you have Terraform installed on your system. You can download it from the official website: https://www.terraform.io/downloads.html
 
