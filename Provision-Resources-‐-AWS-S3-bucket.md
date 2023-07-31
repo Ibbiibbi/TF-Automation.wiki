@@ -47,6 +47,7 @@ Usage:
 ./terraform_automation.sh init # Initialize Terraform
 ./terraform_automation.sh apply # Apply the Terraform configuration
 ./terraform_automation.sh destroy # Destroy the Terraform resources
+```
 
 By using this automation script, you can avoid manual interaction with Terraform commands, making it easier to manage and maintain your Terraform projects. It allows you to execute repetitive tasks consistently and reduces the chances of human errors during the deployment and teardown of resources.
 
